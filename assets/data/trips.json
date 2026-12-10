@@ -74,6 +74,76 @@
       ]
     },
     {
+      "id": "pulag",
+      "name": "Mt. Pulag",
+      "tag": "Overnight hike",
+      "blurb": "Ambangeg Trail · Bokod, Benguet",
+      "price": "₱5,000",
+      "noteLabel": "Slots",
+      "itinerary": [
+        {
+          "time": "Fri, 9:00 PM",
+          "text": "Assembly in Metro Manila (meeting point sent when you book)"
+        },
+        {
+          "time": "Fri, 10:00 PM",
+          "text": "ETD to Benguet (overnight drive)"
+        },
+        {
+          "time": "Day 1, 7:00 AM",
+          "text": "DENR Visitors' Center, Ambangeg: registration and the required orientation"
+        },
+        {
+          "time": "Day 1, 10:00 AM",
+          "text": "Ride to the Ranger Station; lunch"
+        },
+        {
+          "time": "Day 1, 12:00 NN",
+          "text": "Start trek on the Ambangeg Trail"
+        },
+        {
+          "time": "Day 1, 4:00 PM",
+          "text": "Campsite; set up camp"
+        },
+        {
+          "time": "Day 1, 6:00 PM",
+          "text": "Dinner and socials"
+        },
+        {
+          "time": "Day 2, 3:00 AM",
+          "text": "Summit trek"
+        },
+        {
+          "time": "Day 2, 6:00 AM",
+          "text": "Summit for sunrise and, weather permitting, the sea of clouds"
+        },
+        {
+          "time": "Day 2, 7:00 AM",
+          "text": "Descend to camp; breakfast; break camp"
+        },
+        {
+          "time": "Day 2, 11:00 AM",
+          "text": "Back at the Ranger Station; lunch"
+        },
+        {
+          "time": "Day 2, 12:30 PM",
+          "text": "ETD back to Manila"
+        },
+        {
+          "time": "Day 2, 10:00 PM",
+          "text": "ETA Manila and drop-off"
+        }
+      ],
+      "dates": [
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-10",
+          "status": "open",
+          "note": "6 slots left"
+        }
+      ]
+    },
+    {
       "id": "sagada",
       "name": "Sagada & Banaue",
       "tag": "2 days, 1 night",
@@ -152,7 +222,76 @@
       "blurb": "Papaya River camp · Mariveles, Bataan",
       "price": "₱2,500 all-in",
       "noteLabel": "Pickup",
-      "itinerary": [],
+      "itinerary": [
+        {
+          "time": "Day 1, 3:00 AM",
+          "text": "Assembly in Metro Manila (meeting point sent when you book)"
+        },
+        {
+          "time": "Day 1, 3:30 AM",
+          "text": "ETD to Mariveles, Bataan"
+        },
+        {
+          "time": "Day 1, 7:00 AM",
+          "text": "ETA Brgy. Alas-asin; register"
+        },
+        {
+          "time": "Day 1, 7:30 AM",
+          "text": "Start trek"
+        },
+        {
+          "time": "Day 1, 10:30 AM",
+          "text": "Papaya River campsite; set up camp"
+        },
+        {
+          "time": "Day 1, 12:00 NN",
+          "text": "Lunch, free time and a dip in Papaya River"
+        },
+        {
+          "time": "Day 1, 6:00 PM",
+          "text": "Dinner and socials at camp"
+        },
+        {
+          "time": "Day 1, 9:00 PM",
+          "text": "Lights out"
+        },
+        {
+          "time": "Day 2, 3:30 AM",
+          "text": "Wake-up call"
+        },
+        {
+          "time": "Day 2, 4:00 AM",
+          "text": "Trek up to Tarak Ridge"
+        },
+        {
+          "time": "Day 2, 6:00 AM",
+          "text": "Sunrise on the ridge, with views of Manila Bay and Corregidor"
+        },
+        {
+          "time": "Day 2, 7:30 AM",
+          "text": "Descend to Papaya River camp"
+        },
+        {
+          "time": "Day 2, 9:00 AM",
+          "text": "Breakfast; break camp"
+        },
+        {
+          "time": "Day 2, 10:30 AM",
+          "text": "Descend to the jump-off"
+        },
+        {
+          "time": "Day 2, 1:30 PM",
+          "text": "Back at Alas-asin; wash up"
+        },
+        {
+          "time": "Day 2, 2:30 PM",
+          "text": "ETD back to Manila"
+        },
+        {
+          "time": "Day 2, 6:00 PM",
+          "text": "ETA Manila and drop-off"
+        }
+      ],
       "dates": [
         {
           "start": "2027-01-30",
@@ -169,7 +308,52 @@
       "blurb": "Home of Apo Whang-Od · Tinglayan, Kalinga",
       "price": "₱4,000 all-in",
       "noteLabel": "Pickup",
-      "itinerary": [],
+      "itinerary": [
+        {
+          "time": "Fri, 9:00 PM",
+          "text": "Assembly in Metro Manila (meeting point sent when you book)"
+        },
+        {
+          "time": "Fri, 10:00 PM",
+          "text": "ETD to Kalinga (overnight drive)"
+        },
+        {
+          "time": "Day 1, 10:00 AM",
+          "text": "ETA jump-off; trek up to Buscalan village"
+        },
+        {
+          "time": "Day 1, 12:00 NN",
+          "text": "Lunch at the homestay; settle in"
+        },
+        {
+          "time": "Day 1, 1:30 PM",
+          "text": "Time with the Butbut community, home of Apo Whang-Od; tattoo sessions with the village's tattoo artists (optional, paid separately)"
+        },
+        {
+          "time": "Day 1, 6:00 PM",
+          "text": "Dinner"
+        },
+        {
+          "time": "Day 1, 9:00 PM",
+          "text": "Lights out"
+        },
+        {
+          "time": "Day 2, 6:00 AM",
+          "text": "Breakfast; explore the village and its handmade crafts"
+        },
+        {
+          "time": "Day 2, 10:00 AM",
+          "text": "Trek back down to the jump-off"
+        },
+        {
+          "time": "Day 2, 12:00 NN",
+          "text": "ETD back to Manila"
+        },
+        {
+          "time": "Day 2, 11:00 PM",
+          "text": "ETA Manila and drop-off (late night)"
+        }
+      ],
       "dates": [
         {
           "start": "2027-02-06",
@@ -186,7 +370,48 @@
       "blurb": "UPLB Trail · Los Baños, Laguna",
       "price": "₱1,500 all-in",
       "noteLabel": "Assembly",
-      "itinerary": [],
+      "itinerary": [
+        {
+          "time": "3:30 AM",
+          "text": "Assembly in Metro Manila (meeting point sent when you book)"
+        },
+        {
+          "time": "4:00 AM",
+          "text": "ETD to Los Baños, Laguna"
+        },
+        {
+          "time": "6:00 AM",
+          "text": "ETA UPLB College of Forestry; register and meet your guide"
+        },
+        {
+          "time": "6:30 AM",
+          "text": "Start trek on the UPLB Trail"
+        },
+        {
+          "time": "9:00 AM",
+          "text": "Rest stop at Agila Base"
+        },
+        {
+          "time": "11:30 AM",
+          "text": "Peak 2 summit (Station 30); lunch"
+        },
+        {
+          "time": "12:30 PM",
+          "text": "Start the descent"
+        },
+        {
+          "time": "4:00 PM",
+          "text": "Back at the jump-off; wash up"
+        },
+        {
+          "time": "5:00 PM",
+          "text": "ETD back to Manila"
+        },
+        {
+          "time": "7:00 PM",
+          "text": "ETA Manila and drop-off"
+        }
+      ],
       "dates": [
         {
           "start": "2027-02-13",
@@ -203,7 +428,64 @@
       "blurb": "San Juan, Batangas",
       "price": "₱2,000 all-in",
       "noteLabel": "Pickup",
-      "itinerary": [],
+      "itinerary": [
+        {
+          "time": "Day 1, 4:00 AM",
+          "text": "Assembly in Metro Manila (meeting point sent when you book)"
+        },
+        {
+          "time": "Day 1, 4:30 AM",
+          "text": "ETD to San Juan, Batangas"
+        },
+        {
+          "time": "Day 1, 8:30 AM",
+          "text": "ETA Brgy. Hugom; register and meet your guide"
+        },
+        {
+          "time": "Day 1, 9:30 AM",
+          "text": "Start trek from the beachfront"
+        },
+        {
+          "time": "Day 1, 2:30 PM",
+          "text": "Niyugan Campsite; set up camp"
+        },
+        {
+          "time": "Day 1, 6:00 PM",
+          "text": "Dinner and socials"
+        },
+        {
+          "time": "Day 2, 5:00 AM",
+          "text": "Wake-up call; short climb to the summit"
+        },
+        {
+          "time": "Day 2, 5:30 AM",
+          "text": "Sunrise at the summit"
+        },
+        {
+          "time": "Day 2, 7:30 AM",
+          "text": "Breakfast; break camp"
+        },
+        {
+          "time": "Day 2, 9:00 AM",
+          "text": "Start the descent"
+        },
+        {
+          "time": "Day 2, 11:00 AM",
+          "text": "Side trip to Naambon Falls"
+        },
+        {
+          "time": "Day 2, 12:30 PM",
+          "text": "Back at Hugom; lunch and beach time"
+        },
+        {
+          "time": "Day 2, 3:00 PM",
+          "text": "ETD back to Manila"
+        },
+        {
+          "time": "Day 2, 7:00 PM",
+          "text": "ETA Manila and drop-off"
+        }
+      ],
       "dates": [
         {
           "start": "2027-02-20",
@@ -220,7 +502,72 @@
       "blurb": "Bontoc, Mountain Province",
       "price": "₱4,000 all-in",
       "noteLabel": "Pickup",
-      "itinerary": [],
+      "itinerary": [
+        {
+          "time": "Fri, 9:00 PM",
+          "text": "Assembly in Metro Manila (meeting point sent when you book)"
+        },
+        {
+          "time": "Fri, 10:00 PM",
+          "text": "ETD to Bontoc, Mountain Province (overnight drive)"
+        },
+        {
+          "time": "Day 1, 8:00 AM",
+          "text": "ETA Bontoc; breakfast"
+        },
+        {
+          "time": "Day 1, 9:00 AM",
+          "text": "ETA Maligcong; register and check in at the homestay"
+        },
+        {
+          "time": "Day 1, 10:00 AM",
+          "text": "Walk the Maligcong Rice Terraces"
+        },
+        {
+          "time": "Day 1, 12:00 NN",
+          "text": "Lunch and rest"
+        },
+        {
+          "time": "Day 1, 4:00 PM",
+          "text": "Hike Mt. Fato with a local guide"
+        },
+        {
+          "time": "Day 1, 5:30 PM",
+          "text": "Mt. Fato summit for sunset; descend"
+        },
+        {
+          "time": "Day 1, 7:00 PM",
+          "text": "Dinner at the homestay"
+        },
+        {
+          "time": "Day 1, 9:00 PM",
+          "text": "Lights out (village curfew)"
+        },
+        {
+          "time": "Day 2, 4:00 AM",
+          "text": "Hike Mt. Kupapey"
+        },
+        {
+          "time": "Day 2, 6:00 AM",
+          "text": "Mt. Kupapey summit for sunrise over the terraces"
+        },
+        {
+          "time": "Day 2, 7:30 AM",
+          "text": "Descend through the rice terraces"
+        },
+        {
+          "time": "Day 2, 9:00 AM",
+          "text": "Breakfast; pack up"
+        },
+        {
+          "time": "Day 2, 10:00 AM",
+          "text": "ETD back to Manila"
+        },
+        {
+          "time": "Day 2, 9:00 PM",
+          "text": "ETA Manila and drop-off"
+        }
+      ],
       "dates": [
         {
           "start": "2027-02-27",
