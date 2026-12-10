@@ -600,7 +600,10 @@
       day.appendChild(el("span", "tripcal-num", String(d.getDate())));
       if (on.length) {
         var tags = el("span", "tripcal-tags");
-        on.forEach(function (t) { tags.appendChild(el("span", "tripcal-tag" + (label(t) ? " is-done" : ""), t.place.name)); });
+        on.forEach(function (t) {
+          var full = !label(t) && t.status === "full";
+          tags.appendChild(el("span", "tripcal-tag" + (label(t) ? " is-done" : full ? " is-full" : ""), (full ? "Full · " : "") + t.place.name));
+        });
         day.appendChild(tags);
       }
       cell.appendChild(day);

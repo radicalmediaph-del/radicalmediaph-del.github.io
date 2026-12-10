@@ -698,6 +698,7 @@ button.tripcal-day{cursor:pointer}
   background:#b9501f;color:#fff
 }
 .tripcal-tag.is-done{background:rgba(11,31,38,.08);color:var(--muted);text-decoration:line-through}
+.tripcal-tag.is-full{background:#0b1f26;color:#fff}
 @media (max-width:700px){
   .tripcal{padding:22px 14px 18px}
   .tripcal-row{gap:4px;margin-bottom:4px}

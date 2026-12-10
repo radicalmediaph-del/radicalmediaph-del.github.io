@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-12",
+  "updated": "2026-12-10",
   "places": [
     {
       "id": "sembrano",
@@ -64,6 +64,29 @@
           "end": "2026-12-05",
           "status": "open",
           "note": "3:00 AM · Cubao, Shaw Blvd or MOA"
+        },
+        {
+          "start": "2027-01-03",
+          "end": "2027-01-03",
+          "status": "open",
+          "note": "1:00 AM · Cubao, Shaw Blvd or MOA"
+        }
+      ]
+    },
+    {
+      "id": "pulag",
+      "name": "Mt. Pulag",
+      "tag": "Overnight hike",
+      "blurb": "Ambangeg Trail · Kabayan, Benguet",
+      "price": "",
+      "noteLabel": "Slots",
+      "itinerary": [],
+      "dates": [
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-10",
+          "status": "open",
+          "note": "6 slots left"
         }
       ]
     },
@@ -130,6 +153,114 @@
           "end": "2026-12-06",
           "status": "open",
           "note": "Evening of Friday 4 December"
+        },
+        {
+          "start": "2027-01-16",
+          "end": "2027-01-17",
+          "status": "full",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "amuyao",
+      "name": "Mt. Amuyao",
+      "tag": "Overnight hike",
+      "blurb": "Barlig, Mountain Province",
+      "price": "",
+      "noteLabel": "Pickup",
+      "itinerary": [],
+      "dates": [
+        {
+          "start": "2027-01-23",
+          "end": "2027-01-24",
+          "status": "open",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "tarak",
+      "name": "Tarak Ridge",
+      "tag": "Overnight hike",
+      "blurb": "Papaya River camp · Mariveles, Bataan",
+      "price": "",
+      "noteLabel": "Pickup",
+      "itinerary": [],
+      "dates": [
+        {
+          "start": "2027-01-30",
+          "end": "2027-01-31",
+          "status": "open",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "buscalan",
+      "name": "Buscalan",
+      "tag": "Overnight trip",
+      "blurb": "Home of Apo Whang-Od · Tinglayan, Kalinga",
+      "price": "",
+      "noteLabel": "Pickup",
+      "itinerary": [],
+      "dates": [
+        {
+          "start": "2027-02-06",
+          "end": "2027-02-07",
+          "status": "open",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "makiling",
+      "name": "Mt. Makiling",
+      "tag": "Day hike",
+      "blurb": "UPLB Trail · Los Baños, Laguna",
+      "price": "",
+      "noteLabel": "Assembly",
+      "itinerary": [],
+      "dates": [
+        {
+          "start": "2027-02-13",
+          "end": "2027-02-13",
+          "status": "open",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "daguldol",
+      "name": "Mt. Daguldol",
+      "tag": "Overnight hike",
+      "blurb": "San Juan, Batangas",
+      "price": "",
+      "noteLabel": "Pickup",
+      "itinerary": [],
+      "dates": [
+        {
+          "start": "2027-02-20",
+          "end": "2027-02-21",
+          "status": "open",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "kupapey-fato",
+      "name": "Mt. Kupapey & Mt. Fato",
+      "tag": "Overnight hike",
+      "blurb": "Bontoc, Mountain Province",
+      "price": "",
+      "noteLabel": "Pickup",
+      "itinerary": [],
+      "dates": [
+        {
+          "start": "2027-02-27",
+          "end": "2027-02-28",
+          "status": "open",
+          "note": ""
         }
       ]
     },
