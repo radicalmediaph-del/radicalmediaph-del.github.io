@@ -729,3 +729,4 @@ button.tripcal-day{cursor:pointer}
 .tripcal-item.is-done .tripcal-name,.tripcal-item.is-done .tripcal-when{color:var(--muted);text-decoration:line-through}
 .btn--glass-dark{background:transparent;color:var(--ink);border:1px solid var(--line)}
 .btn--glass-dark:hover{border-color:var(--sun);color:var(--sun)}
+.itin--single .itin-row .t{flex:none;min-width:8.6em}
